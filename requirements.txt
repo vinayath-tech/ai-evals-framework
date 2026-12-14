@@ -1,0 +1,7 @@
+# The Claude API SDK (used only in agent.py).
+anthropic>=2.20.0
+# Optional tracing to Langfuse (tracing.py). Agreed exception to the
+# standard-library rule; tracing stays off unless the Langfuse keys are in .env.
+opentelemetry-sdk>=1.46.0
+opentelemetry-exporter-otlp-proto-http>=1.46.0
+# Everything else is the Python standard library.

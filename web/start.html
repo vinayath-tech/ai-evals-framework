@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="notice-body">
+  <main class="notice-card">
+    <h1>Shop assistant</h1>
+    <p class="{{message_class}}">{{message}}</p>
+    <p>Ask about our products, stock, delivery, returns and warranty.</p>
+    <form method="post" action="/start">
+      <button type="submit" class="start-button">Start chat</button>
+    </form>
+    <p class="muted small">Starting a chat creates a private session in this browser. It lasts {{session_hours}} hours or until you end it.</p>
+  </main>
+</body>
+</html>

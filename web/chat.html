@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- app.js reads this and sends it with every request (CSRF protection). -->
+  <meta name="csrf-token" content="{{csrf_token}}">
+  <title>Shop assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="top-bar">
+    <div>
+      <strong>Shop assistant</strong>
+      <span class="muted small">· {{model}}</span>
+    </div>
+    <div class="top-actions">
+      <span class="muted small" title="Your session ID (shortened). Expires {{expires_at}} UTC.">Session <span class="session-id">{{session_label}}</span></span>
+      <button id="reset-button" class="secondary" type="button">New conversation</button>
+      <form method="post" action="/logout">
+        <input type="hidden" name="csrf_token" value="{{csrf_token}}">
+        <button class="secondary" type="submit" title="Ends this session: the access link will stop working">End session</button>
+      </form>
+    </div>
+  </header>
+
+  <main id="messages" class="messages" aria-live="polite">
+    <div class="message assistant">
+      <div class="bubble">Hi! Ask me about our products, stock, delivery, returns or warranty.</div>
+    </div>
+  </main>
+
+  <div class="suggestions" id="suggestions">
+    <button type="button" class="chip">Is the Pulse mini speaker in stock?</button>
+    <button type="button" class="chip">Can I return opened earbuds?</button>
+    <button type="button" class="chip">Can gas canisters go by express delivery?</button>
+  </div>
+
+  <form id="chat-form" class="composer">
+    <textarea id="question" rows="2" maxlength="1000"
+              placeholder="Type your question… (Enter to send, Shift+Enter for a new line)" required></textarea>
+    <button id="send-button" type="submit">Send</button>
+  </form>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
