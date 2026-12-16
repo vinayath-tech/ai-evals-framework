@@ -187,7 +187,7 @@ def run_tool_traced(tracer, block, conversation_id):
     return result_text, is_error
 
 
-def answer_question(client, messages, question, conversation_id=None):
+def answer_question(client, messages, question, conversation_id=None, scenario_id=None):
     """Answer one customer question.
 
     messages is the conversation so far and is updated in place, so the
@@ -195,6 +195,9 @@ def answer_question(client, messages, question, conversation_id=None):
 
     conversation_id (optional) groups every question of one chat into one
     Langfuse session. It must be a random ID, never the web session ID.
+
+    scenario_id (optional) tags the trace with the planned test scenario
+    being run, so the scenario and its traces stay linked.
 
     Returns a dict:
         text        - the answer to show the customer
@@ -206,7 +209,8 @@ def answer_question(client, messages, question, conversation_id=None):
     # If tracing is off, this span does nothing.
     tracer = tracing.get_tracer()
     with tracer.start_as_current_span("chat.question") as span:
-        tracing.set_common_attributes(span, conversation_id)
+        # Child spans (tools, Claude calls) copy these from this span.
+        tracing.set_common_attributes(span, conversation_id, scenario_id)
         span.set_attribute("langfuse.observation.type", "agent")
         tracing.set_content(span, "langfuse.observation.input", question)
 

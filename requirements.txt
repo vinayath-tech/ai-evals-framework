@@ -4,4 +4,7 @@ anthropic>=2.20.0
 # standard-library rule; tracing stays off unless the Langfuse keys are in .env.
 opentelemetry-sdk>=1.46.0
 opentelemetry-exporter-otlp-proto-http>=1.46.0
+# DocETL for LLM-powered data processing pipelines. Agreed exception to the
+# standard-library rule; the chat agent and web app don't import it.
+docetl>=0.3.0
 # Everything else is the Python standard library.

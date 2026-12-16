@@ -170,6 +170,21 @@ class TestAgentSpans(unittest.TestCase):
         self.assertEqual(child.attributes["langfuse.trace.name"], "chat.question")
         self.assertEqual(child.attributes["langfuse.session.id"], "conv-test5")
 
+    def test_scenario_id_reaches_every_span(self):
+        client, sent = tracing_client(stock_question_responses())
+        agent.answer_question(client, [], "Is the mini speaker in stock?", "conv-test6", "pilot-0001")
+        spans = self.exporter.get_finished_spans()
+        self.assertEqual(len(spans), 3)
+        for span in spans:
+            self.assertEqual(span.attributes["shopping.scenario_id"], "pilot-0001")
+            self.assertEqual(span.attributes["langfuse.trace.metadata.scenario_id"], "pilot-0001")
+
+    def test_no_scenario_id_outside_scenario_runs(self):
+        client, sent = tracing_client(stock_question_responses())
+        agent.answer_question(client, [], "Is the mini speaker in stock?", "conv-test7")
+        for span in self.exporter.get_finished_spans():
+            self.assertNotIn("shopping.scenario_id", span.attributes)
+
     def test_long_tool_results_are_shortened(self):
         long_text = "x" * (tracing.MAX_ATTRIBUTE_CHARS + 500)
         self.assertEqual(len(tracing.shorten(long_text)), tracing.MAX_ATTRIBUTE_CHARS + len("... (cut)"))

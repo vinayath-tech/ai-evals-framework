@@ -1,0 +1,68 @@
+# Run the shop agent's classified evaluation cases on every pull request.
+#
+# Each case runs five times in a fresh Docker container (Harbor), graded by
+# Reward Kit: code checks, plus the frozen HW5 judge where a case needs one.
+# A regression case blocks the PR if any of its five runs fails; a
+# capability case is reported but never blocks.
+#
+# Repository settings needed (Settings > Secrets and variables > Actions):
+#   variable  CLAUDE_MODEL        the agent model, e.g. claude-haiku-5-5
+#   secret    ANTHROPIC_API_KEY   the agent provider's key
+#   secret    OPENAI_API_KEY      the judge provider's key (gpt-4o-mini)
+# Secret values never appear in this file. GitHub does not pass secrets to
+# pull requests from forks, so those runs will fail at the agent step.
+name: evals
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  harbor-evals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Harbor
+        run: python -m pip install harbor==0.23.0
+
+      - name: Generate the classified Harbor tasks
+        # Refuses any case that is still missing its classification.
+        run: python scripts/export_harbor_tasks.py
+
+      - name: Run every case five times in fresh Docker containers
+        run: |
+          PYTHONPATH="$PWD" harbor run \
+            -p .harbor/tasks \
+            -a harbor_adapter.agent:ShopAgent \
+            -m "$CLAUDE_MODEL" \
+            -e docker \
+            --n-attempts 5 \
+            --job-name hw6-evals \
+            --jobs-dir .harbor/jobs \
+            --yes
+
+      - name: Summarize and apply the regression gate
+        if: always()
+        # Writes the per-case table to the job summary; exits 1 if a regression case failed.
+        run: python scripts/summarize_harbor_job.py .harbor/jobs/hw6-evals --expected-attempts 5
+
+      - name: Upload the Harbor job
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hw6-evals
+          path: .harbor/jobs/hw6-evals
+          if-no-files-found: warn
