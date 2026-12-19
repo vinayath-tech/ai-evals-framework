@@ -11,3 +11,6 @@ __pycache__/
 # Local Claude Code settings and empty tool folders
 .claude/
 .deepeval/
+
+# Harbor tasks and job results (HW6), regenerated on every run
+.harbor/

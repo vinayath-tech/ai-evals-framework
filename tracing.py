@@ -44,7 +44,14 @@ RECORD_CONTENT = True
 
 # Attributes every span needs so Langfuse v4 can filter on it. Langfuse
 # filters each span on its own, not the whole trace.
-INHERITED_ATTRIBUTES = ["langfuse.trace.name", "langfuse.session.id"]
+# The scenario attributes are set only when a planned test scenario is run
+# (scenarios/), so its traces can be found by scenario ID.
+INHERITED_ATTRIBUTES = [
+    "langfuse.trace.name",
+    "langfuse.session.id",
+    "shopping.scenario_id",
+    "langfuse.trace.metadata.scenario_id",
+]
 
 
 class CopyLangfuseAttributes(SpanProcessor):
@@ -171,11 +178,16 @@ def shorten(text):
     return text[:MAX_ATTRIBUTE_CHARS] + "... (cut)"
 
 
-def set_common_attributes(span, conversation_id):
+def set_common_attributes(span, conversation_id, scenario_id=None):
     """Attributes Langfuse needs on every span (v4 filters on each span, not the trace)."""
     span.set_attribute("langfuse.trace.name", "chat.question")
     if conversation_id:
         span.set_attribute("langfuse.session.id", conversation_id)
+    if scenario_id:
+        # shopping.scenario_id links the trace to its scenario plan. The
+        # metadata copy shows up in Langfuse's metadata column and filters.
+        span.set_attribute("shopping.scenario_id", scenario_id)
+        span.set_attribute("langfuse.trace.metadata.scenario_id", scenario_id)
 
 
 def set_content(span, name, value):

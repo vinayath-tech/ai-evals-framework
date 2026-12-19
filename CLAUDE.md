@@ -19,7 +19,7 @@ These rules apply to all code in this repo.
 - Prioritise readability over cleverness. Write explicit, step-by-step logic instead of dense one-liners.
 - Use standard `for` and `while` loops. Prefer them over nested list/dict comprehensions, `map()`, `filter()` and `lambda`.
 - Keep the architecture flat. Use simple functions and basic data structures (`list`, `dict`, `set`). Avoid custom classes, inheritance, decorators, metaclasses, generators and async/await unless strictly necessary.
-- Stick to the standard library (`sqlite3`, `csv`, `json`, `pathlib`, `datetime`, `unittest`) rather than external frameworks unless requested. The agreed exceptions are the `anthropic` SDK, used only in `agent.py` to call Claude, and the OpenTelemetry SDK and exporter, used in `tracing.py`.
+- Stick to the standard library (`sqlite3`, `csv`, `json`, `pathlib`, `datetime`, `unittest`) rather than external frameworks unless requested. The agreed exceptions are the `anthropic` SDK, used only in `agent.py` to call Claude, the OpenTelemetry SDK and exporter, used in `tracing.py`, and DocETL (`docetl`) for LLM-powered data processing pipelines. The chat agent and web app must not import DocETL.
 - Add brief "why" comments on non-obvious steps to explain the logic, not just what the syntax does.
 
 ## Planned layout
@@ -34,7 +34,11 @@ policies/               # policy markdown files
 tests/                  # unittest tests for tools.py and the seed/index scripts
 ```
 
-Evals are out of scope for this repo: the user is building their own. Don't create `evals/`, `run_evals.py` or eval scoring, and don't suggest them as a next step.
+Evals are the user's own work. Don't create `evals/`, `run_evals.py` or eval scoring on your own initiative, and don't suggest them as a next step.
+
+Exception, at the user's request (2026-12-15): calibrating one LLM judge for one failure mode, following the user's HW5 handout, the `write-judge-prompt` and `validate-evaluator` skills in `.agents/skills/`, and DocETL for batches and statistics. It lives in `analysis/` (`run_judges.py`, `helpers.py`, `state/`, `prompts/`, `report/`). Work on it only as the user directs. The user makes every label and final decision. Show the model and trace count and wait for approval before any paid batch. Never show test-split predictions before the user freezes the judge.
+
+Second exception, at the user's request (2026-12-15): HW6 CI evaluation cases, following the user's HW6 handout. Cases live in `eval_cases/cases.jsonl`; `replay/rollout.py` runs a case against `agent.py` and grades it; `harbor_adapter/` (`ShopAgent`, a class because Harbor requires one) and `scripts/*_harbor_job.py` export and summarize Harbor 0.23.0 jobs; `tests/eval/passk.py` has pass@k, pass^k and the CI gate; `.github/workflows/evals.yml` runs it on pull requests. Code checks decide exact facts; anything needing interpretation uses only the frozen HW5 judge, unchanged (prompt, model, `render_trace`, `run_docetl_judge`, `normalise_verdict` from `analysis/helpers.py`). Harbor is installed as a `uv tool` (`C:\Users\gokul\.local\bin\harbor.exe`), not in `.venv`, because its dependencies clash with DocETL's. Before any paid run, show the model, tasks, agent runs and judge calls and wait for approval. The user adds `kind` / `baseline_pass_rate` and makes the final classifications. Never print or commit secret values.
 
 Data flow: `seed_db.py` and `build_policy_index.py` run once to build `data/`. `chat.py` takes a question, then `agent.py` sends it to Claude with the tool list. When Claude asks for a tool, `agent.py` looks the name up in a plain dict of tool name -> function in `tools.py`, runs it, and returns the result as JSON. This repeats until Claude gives a final answer.
 
