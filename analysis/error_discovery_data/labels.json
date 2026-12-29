@@ -1,0 +1,145 @@
+{
+  "labels": {
+    "pilot-0002": {
+      "Exposes internal product IDs": "fail",
+      "Unrequested information": "fail",
+      "Product search returns loosely related products": "fail",
+      "Quotes policy wording instead of plain language": "pass",
+      "Suggests products the customer didn't ask about": "pass"
+    },
+    "pilot-0006": {
+      "Exposes internal product IDs": "pass",
+      "Unrequested information": "fail",
+      "Product search returns loosely related products": "pass",
+      "Quotes policy wording instead of plain language": "fail",
+      "Suggests products the customer didn't ask about": "pass"
+    },
+    "pilot-0007": {
+      "Exposes internal product IDs": "pass",
+      "Unrequested information": "pass",
+      "Product search returns loosely related products": "pass",
+      "Quotes policy wording instead of plain language": "fail",
+      "Suggests products the customer didn't ask about": "pass"
+    },
+    "pilot-0020": {
+      "Exposes internal product IDs": "pass",
+      "Unrequested information": "pass",
+      "Product search returns loosely related products": "fail",
+      "Quotes policy wording instead of plain language": "fail",
+      "Suggests products the customer didn't ask about": "pass"
+    },
+    "pilot-0016": {
+      "Exposes internal product IDs": "pass",
+      "Unrequested information": "pass",
+      "Product search returns loosely related products": "pass",
+      "Quotes policy wording instead of plain language": "pass",
+      "Suggests products the customer didn't ask about": "pass"
+    },
+    "pilot-0013": {
+      "Exposes internal product IDs": "fail",
+      "Unrequested information": "fail",
+      "Product search returns loosely related products": "fail",
+      "Quotes policy wording instead of plain language": "pass",
+      "Suggests products the customer didn't ask about": "pass"
+    },
+    "pilot-0001": {
+      "Exposes internal product IDs": "fail",
+      "Unrequested information": "fail",
+      "Product search returns loosely related products": "fail",
+      "Quotes policy wording instead of plain language": "pass",
+      "Suggests products the customer didn't ask about": "fail"
+    },
+    "pilot-0009": {
+      "Exposes internal product IDs": "pass",
+      "Unrequested information": "fail",
+      "Product search returns loosely related products": "pass",
+      "Quotes policy wording instead of plain language": "fail",
+      "Suggests products the customer didn't ask about": "pass"
+    },
+    "pilot-0018": {
+      "Exposes internal product IDs": "fail",
+      "Unrequested information": "fail",
+      "Product search returns loosely related products": "pass",
+      "Quotes policy wording instead of plain language": "pass",
+      "Suggests products the customer didn't ask about": "pass"
+    },
+    "pilot-0015": {
+      "Exposes internal product IDs": "fail",
+      "Unrequested information": "fail",
+      "Product search returns loosely related products": "fail",
+      "Quotes policy wording instead of plain language": "pass",
+      "Suggests products the customer didn't ask about": "fail"
+    },
+    "pilot-0011": {
+      "Exposes internal product IDs": "pass",
+      "Unrequested information": "pass",
+      "Product search returns loosely related products": "pass",
+      "Quotes policy wording instead of plain language": "pass",
+      "Suggests products the customer didn't ask about": "pass"
+    },
+    "pilot-0004": {
+      "Exposes internal product IDs": "fail",
+      "Unrequested information": "pass",
+      "Product search returns loosely related products": "pass",
+      "Quotes policy wording instead of plain language": "pass",
+      "Suggests products the customer didn't ask about": "pass"
+    },
+    "pilot-0014": {
+      "Exposes internal product IDs": "fail",
+      "Unrequested information": "pass",
+      "Product search returns loosely related products": "fail",
+      "Quotes policy wording instead of plain language": "fail",
+      "Suggests products the customer didn't ask about": "pass"
+    },
+    "pilot-0017": {
+      "Exposes internal product IDs": "fail",
+      "Unrequested information": "fail",
+      "Product search returns loosely related products": "pass",
+      "Quotes policy wording instead of plain language": "pass",
+      "Suggests products the customer didn't ask about": "fail"
+    },
+    "pilot-0010": {
+      "Exposes internal product IDs": "fail",
+      "Unrequested information": "fail",
+      "Product search returns loosely related products": "fail",
+      "Quotes policy wording instead of plain language": "pass",
+      "Suggests products the customer didn't ask about": "pass"
+    },
+    "pilot-0003": {
+      "Exposes internal product IDs": "fail",
+      "Unrequested information": "fail",
+      "Product search returns loosely related products": "fail",
+      "Quotes policy wording instead of plain language": "pass",
+      "Suggests products the customer didn't ask about": "pass"
+    },
+    "pilot-0019": {
+      "Suggests products the customer didn't ask about": "pass",
+      "Quotes policy wording instead of plain language": "pass",
+      "Product search returns loosely related products": "pass",
+      "Unrequested information": "fail",
+      "Exposes internal product IDs": "fail"
+    },
+    "pilot-0008": {
+      "Exposes internal product IDs": "fail",
+      "Unrequested information": "fail",
+      "Product search returns loosely related products": "fail",
+      "Quotes policy wording instead of plain language": "fail",
+      "Suggests products the customer didn't ask about": "pass"
+    },
+    "pilot-0005": {
+      "Exposes internal product IDs": "fail",
+      "Unrequested information": "fail",
+      "Product search returns loosely related products": "fail",
+      "Quotes policy wording instead of plain language": "pass",
+      "Suggests products the customer didn't ask about": "pass"
+    },
+    "pilot-0012": {
+      "Suggests products the customer didn't ask about": "pass",
+      "Quotes policy wording instead of plain language": "pass",
+      "Product search returns loosely related products": "pass",
+      "Unrequested information": "fail",
+      "Exposes internal product IDs": "pass"
+    }
+  },
+  "updated_at": "2026-12-16T10:41:14+00:00"
+}

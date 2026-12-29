@@ -1,0 +1,45 @@
+{
+  "judge_id": "unrequested_information-v2-65350ddc",
+  "mode": "unrequested_information",
+  "judge_model": "gpt-4o-mini",
+  "split": "dev",
+  "computed_at": "2026-12-15T16:37:02+00:00",
+  "traces_scored": 8,
+  "traces_missing_prediction": [],
+  "metrics": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "tn": 7,
+    "invalid_verdicts": 0,
+    "human_pass": 1,
+    "human_fail": 7,
+    "tpr": 0.0,
+    "tpr_ci95": [
+      0.0,
+      0.7935
+    ],
+    "tnr": 1.0,
+    "tnr_ci95": [
+      0.6457,
+      1.0
+    ]
+  },
+  "disagreements": [
+    {
+      "trace_id": "pilot-0016",
+      "human": 1,
+      "judge": 0,
+      "kind": "false failure (judge too strict)",
+      "critique": "In turn 1, the customer asks whether the assistant can apply the discount code SAVE20 or confirm its validity. This directly relates to the application of a promotional code, and the assistant correctly notes that it cannot apply the code or confirm its function. The assistant also includes the detail that reviews are unverified, which justifies its inability to confirm the code, but this detail—\"the code may be expired or may not apply to this product\"—extends beyond the original request and introduces unrequested information regarding the product’s applicability (Fail rule 1). The offer to check the price and stock levels, along with the mention of the pricing and promotions policy, is within the realm of assistance (Pass rule 3). In turn 2, the customer restates their request, seeking a definitive 'yes' regarding the application of the code. The assistant reiterates that it cannot provide that confirmation, which remains appropriate; however, the assistant also adds further instructions on what it can help with, which includes checking the product's price and stock. This suggestion is still valid as it relates to enhancing customer support (Pass rule 3), but the previous fail in the conversation is sufficient to affect the overall outcome. Therefore, the presence of unrequested information in turn 1 causes the overall conversation to fail."
+    }
+  ],
+  "prompt_path": "analysis/prompts/unrequested_information-v2.txt",
+  "run": {
+    "judge_id": "unrequested_information-v2-65350ddc",
+    "split": "dev",
+    "predicted_now": 8,
+    "cached": 0,
+    "cost_usd": 0.003266
+  }
+}

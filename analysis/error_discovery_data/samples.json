@@ -1,0 +1,124 @@
+{
+  "samples": [
+    {
+      "record_id": "pilot-0002",
+      "reason": "Cluster 1 representative",
+      "batch": 1,
+      "added_at": "2026-12-14T22:16:36+00:00"
+    },
+    {
+      "record_id": "pilot-0006",
+      "reason": "Cluster 2 representative",
+      "batch": 1,
+      "added_at": "2026-12-14T22:16:36+00:00"
+    },
+    {
+      "record_id": "pilot-0007",
+      "reason": "Cluster 3 representative",
+      "batch": 1,
+      "added_at": "2026-12-14T22:16:36+00:00"
+    },
+    {
+      "record_id": "pilot-0020",
+      "reason": "Cluster 4 representative",
+      "batch": 1,
+      "added_at": "2026-12-14T22:16:36+00:00"
+    },
+    {
+      "record_id": "pilot-0016",
+      "reason": "Cluster 5 representative",
+      "batch": 1,
+      "added_at": "2026-12-14T22:16:36+00:00"
+    },
+    {
+      "record_id": "pilot-0013",
+      "reason": "Cluster 6 representative",
+      "batch": 1,
+      "added_at": "2026-12-14T22:16:36+00:00"
+    },
+    {
+      "record_id": "pilot-0001",
+      "reason": "Cluster 1 representative",
+      "batch": 1,
+      "added_at": "2026-12-14T22:16:36+00:00"
+    },
+    {
+      "record_id": "pilot-0009",
+      "reason": "Cluster 2 representative",
+      "batch": 1,
+      "added_at": "2026-12-14T22:16:36+00:00"
+    },
+    {
+      "record_id": "pilot-0018",
+      "reason": "Cluster 3 representative",
+      "batch": 1,
+      "added_at": "2026-12-14T22:16:36+00:00"
+    },
+    {
+      "record_id": "pilot-0015",
+      "reason": "Cluster 4 representative",
+      "batch": 1,
+      "added_at": "2026-12-14T22:16:36+00:00"
+    },
+    {
+      "record_id": "pilot-0011",
+      "reason": "Cluster 5 representative",
+      "batch": 1,
+      "added_at": "2026-12-14T22:16:36+00:00"
+    },
+    {
+      "record_id": "pilot-0004",
+      "reason": "Random pick",
+      "batch": 1,
+      "added_at": "2026-12-14T22:16:36+00:00"
+    },
+    {
+      "record_id": "pilot-0014",
+      "reason": "Random pick",
+      "batch": 1,
+      "added_at": "2026-12-14T22:16:36+00:00"
+    },
+    {
+      "record_id": "pilot-0017",
+      "reason": "Random pick",
+      "batch": 1,
+      "added_at": "2026-12-14T22:16:36+00:00"
+    },
+    {
+      "record_id": "pilot-0010",
+      "reason": "Random pick",
+      "batch": 1,
+      "added_at": "2026-12-14T22:16:36+00:00"
+    },
+    {
+      "record_id": "pilot-0003",
+      "reason": "Random pick",
+      "batch": 1,
+      "added_at": "2026-12-14T22:16:36+00:00"
+    },
+    {
+      "record_id": "pilot-0019",
+      "reason": "Random pick",
+      "batch": 1,
+      "added_at": "2026-12-14T22:16:36+00:00"
+    },
+    {
+      "record_id": "pilot-0008",
+      "reason": "Random pick",
+      "batch": 1,
+      "added_at": "2026-12-14T22:16:36+00:00"
+    },
+    {
+      "record_id": "pilot-0005",
+      "reason": "Random pick",
+      "batch": 1,
+      "added_at": "2026-12-14T22:16:36+00:00"
+    },
+    {
+      "record_id": "pilot-0012",
+      "reason": "Random pick",
+      "batch": 1,
+      "added_at": "2026-12-14T22:16:36+00:00"
+    }
+  ]
+}

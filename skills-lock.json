@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "validate-evaluator": {
+      "commit": "80d5f7b0127c7572ed9e9339937adbfd7240ffeb",
+      "computedHash": "b91c80127ea44c6859e904ee6018f8af9ae2e49a23af21b8839d0ca3a5200dc3",
+      "skillPath": "skills/validate-evaluator/SKILL.md",
+      "source": "ai-evals-course/evals-skills",
+      "sourceType": "github"
+    },
+    "write-judge-prompt": {
+      "commit": "80d5f7b0127c7572ed9e9339937adbfd7240ffeb",
+      "computedHash": "83cf85000586f333fae2e68511a2571ada06ee53c337e235f23dadfb6d1405b7",
+      "skillPath": "skills/write-judge-prompt/SKILL.md",
+      "source": "ai-evals-course/evals-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

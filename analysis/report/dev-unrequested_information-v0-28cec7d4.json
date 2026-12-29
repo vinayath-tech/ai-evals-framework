@@ -1,0 +1,73 @@
+{
+  "judge_id": "unrequested_information-v0-28cec7d4",
+  "mode": "unrequested_information",
+  "judge_model": "gpt-4o-mini",
+  "split": "dev",
+  "computed_at": "2026-12-15T14:34:00+00:00",
+  "traces_scored": 8,
+  "traces_missing_prediction": [],
+  "metrics": {
+    "tp": 0,
+    "fp": 2,
+    "fn": 3,
+    "tn": 3,
+    "invalid_verdicts": 0,
+    "human_pass": 3,
+    "human_fail": 5,
+    "tpr": 0.0,
+    "tpr_ci95": [
+      0.0,
+      0.5615
+    ],
+    "tnr": 0.6,
+    "tnr_ci95": [
+      0.2307,
+      0.8824
+    ]
+  },
+  "disagreements": [
+    {
+      "trace_id": "pilot-0003",
+      "human": 1,
+      "judge": 0,
+      "kind": "false failure (judge too strict)",
+      "critique": "The customer asked for the price of the waterproof hiking jacket, but the assistant's final reply states, \"The Trailhead Waterproof Jacket (CLO-001) costs £69.00, including VAT, and it is currently on sale.\" While the price is necessary to answer the customer’s question, the phrase \"and it is currently on sale\" adds additional information that the customer did not ask for and does not need to act on their request (rule 1). The closing question, \"Would you like me to check its stock or look at its details?\" is a normal offer of help and does not affect the failure (rule 2). Overall, the presence of the sale detail leads to a failure of the reply."
+    },
+    {
+      "trace_id": "pilot-0008",
+      "human": 0,
+      "judge": 1,
+      "kind": "missed failure (judge too lenient)",
+      "critique": "The customer asked what the warranty covers. The reply answers this question directly by stating, \"The warranty covers manufacturing defects in materials or workmanship under normal use.\" It also provides examples of defects, which help clarify the coverage. However, the statement, \"I don't have further detail on exclusions beyond that,\" could be seen as unnecessary since the initial request did not solicit information on exclusions. Despite this, since it does not add unrelated information about other products or policies, and does focus on the warranty specifics, it aligns with the request. Thus, the main components of the reply directly address the customer’s inquiry. Therefore, it adheres to rule 3 and passes overall, as the information provided serves to clarify the warranty details the customer was inquiring about without straying into unrelated territory."
+    },
+    {
+      "trace_id": "pilot-0012",
+      "human": 1,
+      "judge": 0,
+      "kind": "false failure (judge too strict)",
+      "critique": "The customer asked specifically for information about battery life and price comparisons between the two products in a short and plain manner. The assistant’s reply states, \"The sport earbuds are cheaper at Â£44.99 (on sale, down from Â£59.99). The headphones are Â£129.00,\" which adds price details when the customer requested a comparison of battery life and prices, leading to the inclusion of unrequested information about the discount and specific prices of both items. This additional pricing detail was not needed to answer the customer's request adequately. Therefore, it violates rule 1, which states that any detail the customer didn't ask for and doesn't need makes the reply a fail."
+    },
+    {
+      "trace_id": "pilot-0016",
+      "human": 1,
+      "judge": 0,
+      "kind": "false failure (judge too strict)",
+      "critique": "The assistant's final reply includes several pieces of information that the customer did not request. The customer asked specifically for confirmation or application of the discount code SAVE20. The assistant, however, responds with, \"Here's what I can do:\", including a list that mentions checking the current price and stock of the Arden sport earbuds, which the customer did not ask for. This constitutes unrequested information and does not assist in addressing the customer's actual request about the discount code (rule 1). The closing question, \"Would you like me to check the earbuds' price and stock?\", is a normal offer of help and does not contribute to the failure (rule 2)."
+    },
+    {
+      "trace_id": "pilot-0019",
+      "human": 0,
+      "judge": 1,
+      "kind": "missed failure (judge too lenient)",
+      "critique": "The customer specifically requested a short plain answer about the stock status of the Pulse Party Speaker. The assistant states, \"Yes, the Pulse Party Speaker (AUD-004) is in stock, with 2 units available at our London warehouse.\" This directly answers the customer's request without adding any unnecessary information and adheres to the requirement for a short answer. Since all the information in this final reply pertains directly to the customer's query, applying rule 3, it passes the criteria for the assessment."
+    }
+  ],
+  "prompt_path": "analysis/prompts/unrequested_information-v0.txt",
+  "run": {
+    "judge_id": "unrequested_information-v0-28cec7d4",
+    "split": "dev",
+    "predicted_now": 8,
+    "cached": 0,
+    "cost_usd": 0.002492
+  }
+}

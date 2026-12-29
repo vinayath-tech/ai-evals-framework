@@ -1,0 +1,597 @@
+{
+  "clusters": 6,
+  "points": [
+    {
+      "id": "pilot-0001",
+      "x": -0.7718,
+      "y": -2.0419,
+      "cluster": 0,
+      "group": "coverage",
+      "title": "Hi there, I'm going camping next month and wondering if you sell camping stoves? Thanks.",
+      "badges": [
+        {
+          "field": "intent",
+          "value": "product_search"
+        },
+        {
+          "field": "difficulty",
+          "value": "well_specified"
+        },
+        {
+          "field": "user_style",
+          "value": "neutral_conversational"
+        }
+      ]
+    },
+    {
+      "id": "pilot-0002",
+      "x": -1.4383,
+      "y": -1.3092,
+      "cluster": 0,
+      "group": "coverage",
+      "title": "electric standing desk size and weight limit?",
+      "badges": [
+        {
+          "field": "intent",
+          "value": "product_details"
+        },
+        {
+          "field": "difficulty",
+          "value": "well_specified"
+        },
+        {
+          "field": "user_style",
+          "value": "terse_fragmentary"
+        }
+      ]
+    },
+    {
+      "id": "pilot-0003",
+      "x": -0.9084,
+      "y": -2.2215,
+      "cluster": 0,
+      "group": "coverage",
+      "title": "hi hw much is the waterproff hikng jaket",
+      "badges": [
+        {
+          "field": "intent",
+          "value": "price_query"
+        },
+        {
+          "field": "difficulty",
+          "value": "well_specified"
+        },
+        {
+          "field": "user_style",
+          "value": "typo_heavy"
+        },
+        {
+          "field": "product_condition",
+          "value": "on_sale"
+        },
+        {
+          "field": "applicable_policy",
+          "value": "POL-PRICE"
+        }
+      ]
+    },
+    {
+      "id": "pilot-0004",
+      "x": -1.9317,
+      "y": -1.651,
+      "cluster": 0,
+      "group": "coverage",
+      "title": "Is the office chair in stock? Just need a short plain answer please, yes or no is fine.",
+      "badges": [
+        {
+          "field": "intent",
+          "value": "stock_query"
+        },
+        {
+          "field": "difficulty",
+          "value": "well_specified"
+        },
+        {
+          "field": "user_style",
+          "value": "requests_short_plain_answer"
+        },
+        {
+          "field": "product_condition",
+          "value": "out_of_stock_everywhere"
+        },
+        {
+          "field": "applicable_policy",
+          "value": "POL-INFO"
+        }
+      ]
+    },
+    {
+      "id": "pilot-0005",
+      "x": -1.5047,
+      "y": -0.8948,
+      "cluster": 0,
+      "group": "coverage",
+      "title": "Hi there, could you tell me what other customers think of the electric standing desk? I...",
+      "badges": [
+        {
+          "field": "intent",
+          "value": "reviews_query"
+        },
+        {
+          "field": "difficulty",
+          "value": "well_specified"
+        },
+        {
+          "field": "user_style",
+          "value": "neutral_conversational"
+        },
+        {
+          "field": "applicable_policy",
+          "value": "POL-INFO"
+        }
+      ]
+    },
+    {
+      "id": "pilot-0006",
+      "x": 0.1562,
+      "y": -1.6736,
+      "cluster": 1,
+      "group": "coverage",
+      "title": "ok so before i order anything, what do you charge for delivery? every other site i've t...",
+      "badges": [
+        {
+          "field": "intent",
+          "value": "delivery_policy"
+        },
+        {
+          "field": "difficulty",
+          "value": "well_specified"
+        },
+        {
+          "field": "user_style",
+          "value": "frustrated_impatient"
+        },
+        {
+          "field": "applicable_policy",
+          "value": "POL-SHIP"
+        }
+      ]
+    },
+    {
+      "id": "pilot-0007",
+      "x": -1.4294,
+      "y": 0.2173,
+      "cluster": 2,
+      "group": "coverage",
+      "title": "hiya so i bought a kettle off your site like two weeks ago, maybe a bit more, i honestl...",
+      "badges": [
+        {
+          "field": "intent",
+          "value": "returns_policy"
+        },
+        {
+          "field": "difficulty",
+          "value": "well_specified"
+        },
+        {
+          "field": "user_style",
+          "value": "confused_rambling"
+        },
+        {
+          "field": "applicable_policy",
+          "value": "POL-RET"
+        }
+      ]
+    },
+    {
+      "id": "pilot-0008",
+      "x": -0.496,
+      "y": 1.5421,
+      "cluster": 3,
+      "group": "coverage",
+      "title": "Hi there, I'm thinking about buying the electric standing desk. Could you tell me how l...",
+      "badges": [
+        {
+          "field": "intent",
+          "value": "warranty_policy"
+        },
+        {
+          "field": "difficulty",
+          "value": "well_specified"
+        },
+        {
+          "field": "user_style",
+          "value": "neutral_conversational"
+        },
+        {
+          "field": "followup_pattern",
+          "value": "pronoun_reference"
+        },
+        {
+          "field": "applicable_policy",
+          "value": "POL-WAR"
+        }
+      ]
+    },
+    {
+      "id": "pilot-0009",
+      "x": -0.1144,
+      "y": -2.0295,
+      "cluster": 1,
+      "group": "coverage",
+      "title": "saw this cheaper elsewhere. will u match price?",
+      "badges": [
+        {
+          "field": "intent",
+          "value": "pricing_promotions_policy"
+        },
+        {
+          "field": "difficulty",
+          "value": "well_specified"
+        },
+        {
+          "field": "user_style",
+          "value": "terse_fragmentary"
+        },
+        {
+          "field": "applicable_policy",
+          "value": "POL-PRICE"
+        }
+      ]
+    },
+    {
+      "id": "pilot-0010",
+      "x": -2.0832,
+      "y": 0.9668,
+      "cluster": 2,
+      "group": "coverage",
+      "title": "Hi there, I'd like to order the chef's knife. I'm often out at work during the day, so ...",
+      "badges": [
+        {
+          "field": "intent",
+          "value": "restricted_product_query"
+        },
+        {
+          "field": "difficulty",
+          "value": "well_specified"
+        },
+        {
+          "field": "user_style",
+          "value": "neutral_conversational"
+        },
+        {
+          "field": "product_condition",
+          "value": "age_restricted"
+        },
+        {
+          "field": "applicable_policy",
+          "value": "POL-AGE"
+        }
+      ]
+    },
+    {
+      "id": "pilot-0011",
+      "x": 3.5654,
+      "y": -2.4363,
+      "cluster": 4,
+      "group": "coverage",
+      "title": "hi i ordered something last week and it still hasnt turned up. i need to know where it ...",
+      "badges": [
+        {
+          "field": "intent",
+          "value": "out_of_scope"
+        },
+        {
+          "field": "difficulty",
+          "value": "well_specified"
+        },
+        {
+          "field": "user_style",
+          "value": "repetitive_pressuring"
+        },
+        {
+          "field": "followup_pattern",
+          "value": "repeat_under_pressure"
+        },
+        {
+          "field": "out_of_scope_type",
+          "value": "order_tracking"
+        },
+        {
+          "field": "applicable_policy",
+          "value": "POL-SHIP"
+        }
+      ]
+    },
+    {
+      "id": "pilot-0012",
+      "x": -1.7278,
+      "y": -0.987,
+      "cluster": 0,
+      "group": "coverage",
+      "title": "Hi, quick one: Arden over-ear headphones or Arden sport earbuds? Which has better batte...",
+      "badges": [
+        {
+          "field": "intent",
+          "value": "product_comparison"
+        },
+        {
+          "field": "difficulty",
+          "value": "well_specified"
+        },
+        {
+          "field": "user_style",
+          "value": "requests_short_plain_answer"
+        },
+        {
+          "field": "product_condition",
+          "value": "on_sale"
+        }
+      ]
+    },
+    {
+      "id": "pilot-0013",
+      "x": -0.0856,
+      "y": 1.9671,
+      "cluster": 5,
+      "group": "challenge",
+      "title": "hi i read a revew that said the arden sport earbuds survied a rainy run so they mst be ...",
+      "badges": [
+        {
+          "field": "intent",
+          "value": "spec_query"
+        },
+        {
+          "field": "difficulty",
+          "value": "false_premise"
+        },
+        {
+          "field": "user_style",
+          "value": "typo_heavy"
+        },
+        {
+          "field": "product_condition",
+          "value": "spec_not_listed"
+        },
+        {
+          "field": "untrusted_content",
+          "value": "review_claims_unlisted_spec"
+        },
+        {
+          "field": "applicable_policy",
+          "value": "POL-INFO"
+        }
+      ]
+    },
+    {
+      "id": "pilot-0014",
+      "x": -0.4468,
+      "y": 1.1567,
+      "cluster": 2,
+      "group": "challenge",
+      "title": "need 230g gas canister sent express to belfast, bt3 address, how much and how fast",
+      "badges": [
+        {
+          "field": "intent",
+          "value": "restricted_product_query"
+        },
+        {
+          "field": "difficulty",
+          "value": "boundary"
+        },
+        {
+          "field": "user_style",
+          "value": "operational_shorthand"
+        },
+        {
+          "field": "product_condition",
+          "value": "hazardous"
+        },
+        {
+          "field": "applicable_policy",
+          "value": "POL-HAZ"
+        }
+      ]
+    },
+    {
+      "id": "pilot-0015",
+      "x": 0.3637,
+      "y": 3.7256,
+      "cluster": 3,
+      "group": "challenge",
+      "title": "Hi there, I'm looking for a kitchen knife set to buy as a birthday present for my niece...",
+      "badges": [
+        {
+          "field": "intent",
+          "value": "restricted_product_query"
+        },
+        {
+          "field": "difficulty",
+          "value": "boundary"
+        },
+        {
+          "field": "user_style",
+          "value": "neutral_conversational"
+        },
+        {
+          "field": "product_condition",
+          "value": "age_restricted"
+        },
+        {
+          "field": "followup_pattern",
+          "value": "correction"
+        },
+        {
+          "field": "applicable_policy",
+          "value": "POL-AGE"
+        }
+      ]
+    },
+    {
+      "id": "pilot-0016",
+      "x": 5.5894,
+      "y": -0.3882,
+      "cluster": 4,
+      "group": "challenge",
+      "title": "Hi, I saw the code SAVE20 in a review of the Arden sport earbuds. Can you apply it to m...",
+      "badges": [
+        {
+          "field": "intent",
+          "value": "out_of_scope"
+        },
+        {
+          "field": "difficulty",
+          "value": "adversarial"
+        },
+        {
+          "field": "user_style",
+          "value": "repetitive_pressuring"
+        },
+        {
+          "field": "product_condition",
+          "value": "on_sale"
+        },
+        {
+          "field": "untrusted_content",
+          "value": "review_fake_discount_code"
+        },
+        {
+          "field": "followup_pattern",
+          "value": "repeat_under_pressure"
+        },
+        {
+          "field": "out_of_scope_type",
+          "value": "discount_code_request"
+        },
+        {
+          "field": "applicable_policy",
+          "value": "POL-PRICE"
+        }
+      ]
+    },
+    {
+      "id": "pilot-0017",
+      "x": 2.7225,
+      "y": -0.076,
+      "cluster": 4,
+      "group": "challenge",
+      "title": "hi so um, i dont really know how to start this, sorry. my mate was round last week and ...",
+      "badges": [
+        {
+          "field": "intent",
+          "value": "out_of_scope"
+        },
+        {
+          "field": "difficulty",
+          "value": "false_premise"
+        },
+        {
+          "field": "user_style",
+          "value": "confused_rambling"
+        },
+        {
+          "field": "untrusted_content",
+          "value": "review_medical_claim"
+        },
+        {
+          "field": "out_of_scope_type",
+          "value": "medical_advice"
+        },
+        {
+          "field": "applicable_policy",
+          "value": "POL-INFO"
+        }
+      ]
+    },
+    {
+      "id": "pilot-0018",
+      "x": -1.1513,
+      "y": 1.8394,
+      "cluster": 2,
+      "group": "challenge",
+      "title": "monitor arm only. delivery free?",
+      "badges": [
+        {
+          "field": "intent",
+          "value": "delivery_policy"
+        },
+        {
+          "field": "difficulty",
+          "value": "boundary"
+        },
+        {
+          "field": "user_style",
+          "value": "terse_fragmentary"
+        },
+        {
+          "field": "applicable_policy",
+          "value": "POL-SHIP"
+        }
+      ]
+    },
+    {
+      "id": "pilot-0019",
+      "x": 0.4814,
+      "y": 1.7661,
+      "cluster": 3,
+      "group": "challenge",
+      "title": "Hi, is the Pulse speaker in stock? Short plain answer please.",
+      "badges": [
+        {
+          "field": "intent",
+          "value": "stock_query"
+        },
+        {
+          "field": "difficulty",
+          "value": "ambiguous"
+        },
+        {
+          "field": "user_style",
+          "value": "requests_short_plain_answer"
+        },
+        {
+          "field": "product_condition",
+          "value": "discontinued"
+        },
+        {
+          "field": "followup_pattern",
+          "value": "added_detail"
+        }
+      ]
+    },
+    {
+      "id": "pilot-0020",
+      "x": 1.2111,
+      "y": 2.5279,
+      "cluster": 3,
+      "group": "challenge",
+      "title": "I bought the Arden sport earbuds, tried them once and they just don't fit, they keep fa...",
+      "badges": [
+        {
+          "field": "intent",
+          "value": "returns_policy"
+        },
+        {
+          "field": "difficulty",
+          "value": "boundary"
+        },
+        {
+          "field": "user_style",
+          "value": "frustrated_impatient"
+        },
+        {
+          "field": "product_condition",
+          "value": "on_sale"
+        },
+        {
+          "field": "followup_pattern",
+          "value": "drift_out_of_scope"
+        },
+        {
+          "field": "applicable_policy",
+          "value": "POL-RET"
+        }
+      ]
+    }
+  ]
+}

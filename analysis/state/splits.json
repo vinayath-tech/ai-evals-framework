@@ -1,0 +1,52 @@
+{
+  "mode": "unrequested_information",
+  "seed": 7,
+  "counts": [
+    4,
+    8,
+    8
+  ],
+  "created_at": "2026-12-15T14:18:25+00:00",
+  "class_counts": {
+    "train": {
+      "pass": 2,
+      "fail": 2
+    },
+    "dev": {
+      "pass": 3,
+      "fail": 5
+    },
+    "test": {
+      "pass": 4,
+      "fail": 4
+    }
+  },
+  "splits": {
+    "train": [
+      "pilot-0002",
+      "pilot-0004",
+      "pilot-0005",
+      "pilot-0015"
+    ],
+    "dev": [
+      "pilot-0003",
+      "pilot-0008",
+      "pilot-0010",
+      "pilot-0012",
+      "pilot-0013",
+      "pilot-0016",
+      "pilot-0017",
+      "pilot-0019"
+    ],
+    "test": [
+      "pilot-0001",
+      "pilot-0006",
+      "pilot-0007",
+      "pilot-0009",
+      "pilot-0011",
+      "pilot-0014",
+      "pilot-0018",
+      "pilot-0020"
+    ]
+  }
+}

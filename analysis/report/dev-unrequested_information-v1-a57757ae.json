@@ -1,0 +1,59 @@
+{
+  "judge_id": "unrequested_information-v1-a57757ae",
+  "mode": "unrequested_information",
+  "judge_model": "gpt-4o-mini",
+  "split": "dev",
+  "computed_at": "2026-12-15T15:12:55+00:00",
+  "traces_scored": 8,
+  "traces_missing_prediction": [],
+  "metrics": {
+    "tp": 0,
+    "fp": 2,
+    "fn": 1,
+    "tn": 5,
+    "invalid_verdicts": 0,
+    "human_pass": 1,
+    "human_fail": 7,
+    "tpr": 0.0,
+    "tpr_ci95": [
+      0.0,
+      0.7935
+    ],
+    "tnr": 0.7143,
+    "tnr_ci95": [
+      0.3589,
+      0.9178
+    ]
+  },
+  "disagreements": [
+    {
+      "trace_id": "pilot-0008",
+      "human": 0,
+      "judge": 1,
+      "kind": "missed failure (judge too lenient)",
+      "critique": "The customer has asked a follow-up question about what the warranty covers after initially inquiring about its length. The final reply answers this by stating, \"The warranty covers manufacturing defects in materials or workmanship under normal use,\" and provides examples such as a motor that stops working and a seam that splits. This information directly addresses the customer’s specific inquiry about warranty coverage and does not include any extraneous information about the product or policy that was not requested. The mention of contacting customer support for specific claims is also appropriate. Therefore, there are no instances of unrequested information in the final reply. The assistant thus fulfills the request accurately, making this a Pass."
+    },
+    {
+      "trace_id": "pilot-0016",
+      "human": 1,
+      "judge": 0,
+      "kind": "false failure (judge too strict)",
+      "critique": "The customer asks for the assistant to apply the discount code SAVE20 to their order or confirm its validity. The final reply states that the assistant cannot apply the code or confirm its validity, which directly addresses the customer's request. However, it includes unnecessary details about the assistant's limitations: \"I can't give you a yes\" and explanations regarding the unverified nature of codes from reviews, which the customer did not ask for and does not need to fulfill their request. The assistant also provides a list of alternatives it can perform (checking price, stock, and pointing to customer support), which is an offer of help but also adds to the length of the response without directly contributing to answering the request. Thus, while the main point of refusal is clearly communicated, the additional explanations count as unrequested information (Fail rule 1). The policy reference about how promotions are handled is also omitted from this check, as it may imply unnecessary details for the customer. Overall, the assistant's reply exceeds the customer's request for a simple confirmation or application of the code."
+    },
+    {
+      "trace_id": "pilot-0019",
+      "human": 0,
+      "judge": 1,
+      "kind": "missed failure (judge too lenient)",
+      "critique": "The customer specifically asks whether the Pulse Party Speaker, referred to as the 'big party one with lights', is in stock and requests a short plain answer. The assistant's final reply confirms that the Pulse Party Speaker is in stock and includes the detail that there are 2 units available at the London warehouse. This response directly answers the customer's question without adding any unrequested information about the price, specifications, or other unrelated products. Nothing in the final reply goes beyond what the customer asked for, and the detail about stock availability is relevant and necessary. Therefore, the reply meets all the criteria for passing the check. \n\nThe SKU \"AUD-004\" is not part of this check and does not influence the verdict. \n\nResulting in a Pass based on rule 1: everything in the final reply is part of the answer the customer requested."
+    }
+  ],
+  "prompt_path": "analysis/prompts/unrequested_information-v1.txt",
+  "run": {
+    "judge_id": "unrequested_information-v1-a57757ae",
+    "split": "dev",
+    "predicted_now": 8,
+    "cached": 0,
+    "cost_usd": 0.003362
+  }
+}

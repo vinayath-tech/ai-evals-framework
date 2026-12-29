@@ -1,0 +1,22 @@
+[
+  {
+    "tp": 0,
+    "fp": 2,
+    "fn": 1,
+    "tn": 5,
+    "invalid_verdicts": 0,
+    "human_pass": 1,
+    "human_fail": 7,
+    "tpr": 0.0,
+    "tpr_ci95": [
+      0.0,
+      0.7935
+    ],
+    "tnr": 0.7143,
+    "tnr_ci95": [
+      0.3589,
+      0.9178
+    ],
+    "_counts_prereduce_alignment": 8
+  }
+]
