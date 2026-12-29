@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Error discovery</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Error discovery</div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-view="content" title="Read traces and write free-text notes">Open coding</button>
+      <button class="tab" data-view="map" title="Clusters of all records">Map</button>
+      <button class="tab" data-view="progress" title="Failure modes and agent suggestions">Axial coding <span id="pending-count" class="count hidden"></span></button>
+      <button class="tab" data-view="labels" title="Pass/fail labels per trace and failure mode">Label</button>
+    </nav>
+    <div class="sample-nav">
+      <button id="prev" title="Previous (←)">&#9664;</button>
+      <select id="sample-select" aria-label="Choose a sample"></select>
+      <button id="next" title="Next (→)">&#9654;</button>
+    </div>
+    <div id="save-status" class="save-status">Loading…</div>
+  </header>
+
+  <main>
+    <section id="view-content" class="view content-layout">
+      <nav class="trace-list" aria-label="Pilot traces">
+        <div class="trace-list-head">Traces <span id="trace-count" class="sub"></span></div>
+        <ul id="trace-list"></ul>
+      </nav>
+      <div class="trace-main">
+        <div id="record-header" class="record-header"></div>
+        <div class="doc">
+          <div id="article" class="article"></div>
+          <aside id="margin" class="margin" aria-label="Notes"></aside>
+        </div>
+        <p class="hint">Select any text to add a note. Enter saves, Shift+Enter adds a line, Esc cancels. ← and → move between samples.</p>
+      </div>
+    </section>
+
+    <section id="view-map" class="view hidden">
+      <div class="map-wrap">
+        <svg id="map-svg" role="img" aria-label="Cluster map of all records"></svg>
+        <div id="map-legend" class="map-legend"></div>
+      </div>
+      <div id="map-tooltip" class="map-tooltip hidden"></div>
+    </section>
+
+    <section id="view-progress" class="view hidden">
+      <div id="coverage" class="coverage"></div>
+      <h2>Failure modes</h2>
+      <p class="sub">Built by the agent from your notes, most notes first. Click a heading to collapse it, or a row to jump to that note.</p>
+      <div id="modes" class="modes"></div>
+      <div id="uncategorised"></div>
+      <h2>Agent suggestions to review</h2>
+      <div class="suggest-toolbar">
+        <label><input type="checkbox" id="select-all"> Select all</label>
+        <button id="accept-selected" class="btn accept">Accept selected</button>
+        <button id="dismiss-selected" class="btn dismiss">Dismiss selected</button>
+        <span id="suggest-summary" class="sub"></span>
+      </div>
+      <div id="suggest-list" class="suggest-list"></div>
+    </section>
+
+    <section id="view-labels" class="view hidden">
+      <h2>Labels</h2>
+      <p class="sub">One row per trace, one column per failure mode. Set each cell to Pass (the failure doesn't happen) or Fail (it does). A grey count shows how many of your notes link that trace to that mode. Click a trace to open it.</p>
+      <div class="labels-toolbar">
+        <span id="labels-summary" class="labels-summary"></span>
+        <select id="judge-select" aria-label="Judge to compare"></select>
+        <label class="disagree-toggle"><input type="checkbox" id="disagree-only"> Disagreements only</label>
+        <button id="labels-fill" class="btn" title="Blank cells become Fail if the trace has notes in that mode, otherwise Pass">Fill blanks from notes</button>
+        <button id="labels-csv" class="btn">Download CSV</button>
+      </div>
+      <div class="labels-wrap"><table id="labels-table" class="labels-table"></table></div>
+    </section>
+  </main>
+
+  <div id="popover" class="popover hidden">
+    <div id="popover-quote" class="popover-quote"></div>
+    <textarea id="popover-input" rows="3" placeholder="What's wrong (or notable) here?"></textarea>
+    <div class="popover-hint">Enter to save · Shift+Enter new line · Esc to cancel</div>
+  </div>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

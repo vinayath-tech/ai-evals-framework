@@ -1,0 +1,42 @@
+[
+  {
+    "trace_id": "pilot-0001",
+    "human": 0,
+    "judge": 0
+  },
+  {
+    "trace_id": "pilot-0006",
+    "human": 0,
+    "judge": 0
+  },
+  {
+    "trace_id": "pilot-0007",
+    "human": 1,
+    "judge": 0
+  },
+  {
+    "trace_id": "pilot-0009",
+    "human": 0,
+    "judge": 0
+  },
+  {
+    "trace_id": "pilot-0011",
+    "human": 1,
+    "judge": 0
+  },
+  {
+    "trace_id": "pilot-0014",
+    "human": 1,
+    "judge": 0
+  },
+  {
+    "trace_id": "pilot-0018",
+    "human": 0,
+    "judge": 0
+  },
+  {
+    "trace_id": "pilot-0020",
+    "human": 1,
+    "judge": 0
+  }
+]

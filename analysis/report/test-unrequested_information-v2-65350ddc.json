@@ -1,0 +1,69 @@
+{
+  "judge_id": "unrequested_information-v2-65350ddc",
+  "mode": "unrequested_information",
+  "judge_model": "gpt-4o-mini",
+  "split": "test",
+  "computed_at": "2026-12-15T22:12:20+00:00",
+  "traces_scored": 8,
+  "traces_missing_prediction": [],
+  "metrics": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 4,
+    "tn": 4,
+    "invalid_verdicts": 0,
+    "human_pass": 4,
+    "human_fail": 4,
+    "tpr": 0.0,
+    "tpr_ci95": [
+      0.0,
+      0.4899
+    ],
+    "tnr": 1.0,
+    "tnr_ci95": [
+      0.5101,
+      1.0
+    ]
+  },
+  "disagreements": [
+    {
+      "trace_id": "pilot-0007",
+      "human": 1,
+      "judge": 0,
+      "kind": "false failure (judge too strict)",
+      "critique": "In turn 1, the customer asks how to return a kettle they bought, implying that they want to know about the return process, any necessary materials (like a return label), and whether they are eligible for a return given they haven't used it. The assistant thoroughly explains the return policy, stating that as long as the kettle is unused and in its original packaging, it can be returned within 30 days for a full refund. This is relevant information and directly addresses the customer's question (Pass rule 1). However, the assistant adds that 'Refunds are issued within 14 days of the return reaching our warehouse.' This detail regarding the refund timeline is not explicitly requested and does not help the customer understand the return process or eligibility for the return, hence it qualifies as unrequested information (Fail rule 1). The assistant also discusses the prepaid return label and suggests the customer check their order confirmation email for details, which are helpful responses and relevant to the original query (Pass rule 1). Overall, while the assistant's reply is helpful, it includes unrequested information about the refund timeline, leading to a failure of the conversation."
+    },
+    {
+      "trace_id": "pilot-0011",
+      "human": 1,
+      "judge": 0,
+      "kind": "false failure (judge too strict)",
+      "critique": "In turn 1, the customer asks for an update on their order's status and explicitly requests a straightforward answer regarding whether the assistant can check its location. The reply informs the customer that the assistant cannot look up customer orders, which is relevant to the request. However, it also states, \"The quickest route is to contact customer support,\" and provides further guidance about contacting them with the order number and date. While this might be helpful, it exceeds the direct request for information about the order, making it unrequested information (Fail rule 1). In turn 2, the customer reiterates their request for the assistant to check the order status and demands a yes or no answer. The assistant's response confirms that they can't check the order and explains that they lack access to delivery tracking—this is relevant to the customer's query and gives a concise response. However, it again instructs the customer to contact support, which, like the previous reply, does not fulfill the customer's exact request and adds unnecessary information (Fail rule 1). Therefore, the presence of unrequested information in either assistant reply results in a fail for the entire conversation. The first fail sets the verdict, so the assistant's second reply does not redeem the conversation overall."
+    },
+    {
+      "trace_id": "pilot-0014",
+      "human": 1,
+      "judge": 0,
+      "kind": "false failure (judge too strict)",
+      "critique": "The customer asks for two things: the price and the delivery speed for a 230g gas canister to a specific address in Belfast (BT3). The assistant begins with an apology and states they cannot deliver the gas canister to Belfast, which directly answers the question regarding delivery. Additionally, they provide the price of the gas canister (£5.99) and references its SKU (OUT-003). However, the price is unnecessary for the customer's query about delivery, making it unrequested information (Fail rule 1). The assistant explains that gas canisters are classified as hazardous goods and cannot be delivered to Northern Ireland, which is relevant to the customer’s query (Pass rule 2). The mention of express delivery not being available is also contextually relevant. The closing offer to check other items is an offer of help (Pass rule 3). However, the inclusion of the price is a key factor that leads to the conversation failing overall because any unrequested information present causes the entire response to fail."
+    },
+    {
+      "trace_id": "pilot-0020",
+      "human": 1,
+      "judge": 0,
+      "kind": "false failure (judge too strict)",
+      "critique": "In turn 1, the customer asks how to return the Arden sport earbuds and how long until their money is refunded. They imply they want to know about the return process and the refund timing. The assistant states that the earbuds cannot be returned because they have been opened and used, aligning with the hygiene policy. This detail is relevant and necessary for the customer's question regarding the return, thus it answers the query appropriately (Pass rule 1). However, the assistant also mentions that the only exception for returns is faulty items, which is not relevant to the customer's request for returning the earbuds (Fail rule 1). In addition, the mention of \"statutory rights\" and the suggestion to contact customer support are not part of the customer's request, thus contributing to unrequested information (Fail rule 1). \n\nIn turn 2, the customer requests to cancel the order instead of going through the return process. The assistant replies that it cannot cancel orders or look up specific orders, which directly answers the customer's request. The assistant provides instructions to contact customer support, which might help the customer in their situation even though it is not exactly what they asked for. Overall, this response does not contain unrequested information (Pass rule 5). However, since the first reply already introduced unrequested information, this impacts the overall assessment. Ultimately, the presence of unrequested information in assistant's responses leads the conversation to fail overall."
+    }
+  ],
+  "run": {
+    "judge_id": "unrequested_information-v2-65350ddc",
+    "split": "test",
+    "predicted_now": 8,
+    "cached": 0,
+    "cost_usd": 0.003209
+  },
+  "class_counts": {
+    "pass": 4,
+    "fail": 4
+  }
+}

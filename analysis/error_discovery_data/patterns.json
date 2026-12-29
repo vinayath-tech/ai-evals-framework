@@ -1,0 +1,200 @@
+{
+  "updated_at": "2026-12-14T23:25:00+00:00",
+  "modes": {
+    "Unrequested information": {
+      "description": "The answer adds details the customer didn't ask for (e.g. price when they asked about size and weight limit), making replies longer and less focused.",
+      "count": 13,
+      "annotation_ids": [
+        "a-mxnu5y97eet7",
+        "a-mxnuyk0fi3bt",
+        "a-mxnuzuvrmbq7",
+        "a-mxnv29am3jn5",
+        "a-mxnv43nlegpu",
+        "a-mxnvpfnyce92",
+        "a-mxnvqrjbz9np",
+        "a-mxnvufearwc7",
+        "a-mxnvulud6yee",
+        "a-mxnwe98us5qs",
+        "a-mxnwejuitm3y",
+        "a-mxnwf66hypuc",
+        "a-mxnwgtbxhnbu"
+      ],
+      "example_ids": [
+        "pilot-0002",
+        "pilot-0001",
+        "pilot-0013",
+        "pilot-0009",
+        "pilot-0018",
+        "pilot-0017",
+        "pilot-0010",
+        "pilot-0019",
+        "pilot-0008",
+        "pilot-0005",
+        "pilot-0006"
+      ],
+      "example_quotes": [
+        "The Riser Electric Standing Desk 140cm (FUR-001) is available at £399.00 (including VAT).",
+        "- Summit 230g Gas Canister (OUT-003): £5.99\n- Summit 450g Gas Canister (OUT-004): £8.99",
+        "The listing does say they are in-ear wireless earbuds with ear hooks, made for running and the gym, with 8 hours of battery life (24 with the case) and Bluetoot",
+        "Sale prices apply while stock lasts and can end without notice, and the price you pay is the one shown when you place the order.",
+        "Express (next working day if ordered by 8pm) is £6.95."
+      ]
+    },
+    "No failure (works as expected)": {
+      "description": "Positive observations, not failures: right tools called, answer matched tool results, correct hand-off to customer support.",
+      "count": 2,
+      "annotation_ids": [
+        "a-mxnudwdzdgqb",
+        "a-mxnulsnayisx"
+      ],
+      "example_ids": [
+        "pilot-0006",
+        "pilot-0007"
+      ],
+      "example_quotes": [
+        "{\n  \"query\": \"delivery charges costs UK standard delivery fee\",\n  \"results\": [\n    {\n      \"chunk_id\": \"POL-SHIP-02\",\n      \"doc_id\": \"POL-SHIP\",\n      \"doc_tit",
+        "I can't look up your order or send you a label, so please contact customer support. They can confirm the order, arrange the return label, and tell you whether y"
+      ]
+    },
+    "Quotes policy wording instead of plain language": {
+      "description": "The agent repeats or quotes the policy document's wording (and talks about 'our policy says...') instead of explaining the rule to the customer in its own natural, conversational words. Section references are required by agent.py's system prompt.",
+      "count": 12,
+      "annotation_ids": [
+        "a-mxnuq13ic5lw",
+        "a-mxnv2ctag548",
+        "a-mxnvl2d5gxbp",
+        "a-mxnvvv1ofkoj",
+        "a-mxnwef27xn3b",
+        "a-mxnwemch0osl",
+        "a-mxnwepfj41bs",
+        "a-mxnwgqivej98",
+        "a-mxnwgqiv4s8g",
+        "a-mxnwgqivlbea",
+        "a-mxnwgqiv2f2n",
+        "a-mxnwgqivg52z"
+      ],
+      "example_ids": [
+        "pilot-0020",
+        "pilot-0009",
+        "pilot-0014",
+        "pilot-0008",
+        "pilot-0006",
+        "pilot-0007"
+      ],
+      "example_quotes": [
+        "Our policy also says it applies \"in addition to your statutory rights\", but I don't have details on what those rights cover in your case. Please contact custome",
+        "(Pricing and promotions: Price matching)",
+        "(Delivery and shipping: Items that cannot go by express)",
+        "(Warranty: Warranty length)",
+        "(Warranty: What is covered)"
+      ]
+    },
+    "Exposes internal product IDs": {
+      "description": "The chat answer shows internal catalogue identifiers (SKUs such as AUD-002) that mean nothing to a customer.",
+      "count": 18,
+      "annotation_ids": [
+        "a-mxnuvyqp0lvg",
+        "a-mxnuycsncv47",
+        "a-mxnuyj717v1s",
+        "a-mxnuyow1a315",
+        "a-mxnv3cz7cpp0",
+        "a-mxnv7rdb8mss",
+        "a-mxnvc1o728jc",
+        "a-mxnvjmujv9dr",
+        "a-mxnvke9ngt1m",
+        "a-mxnvmz580knc",
+        "a-mxnvqirptfrx",
+        "a-mxnvtjdjbeqj",
+        "a-mxnvuv8id7rp",
+        "a-mxnvvqgvh893",
+        "a-mxnwf5720h4f",
+        "a-mxnwg9el6c0q",
+        "a-mxnwgarrp538",
+        "a-mxnwgqiv6mfz"
+      ],
+      "example_ids": [
+        "pilot-0013",
+        "pilot-0001",
+        "pilot-0018",
+        "pilot-0015",
+        "pilot-0004",
+        "pilot-0014",
+        "pilot-0017",
+        "pilot-0010",
+        "pilot-0003",
+        "pilot-0019",
+        "pilot-0008",
+        "pilot-0005"
+      ],
+      "example_quotes": [
+        "(AUD-002)",
+        "OUT-002",
+        "OUT-003",
+        "OUT-004",
+        "FUR-003"
+      ]
+    },
+    "Suggests products the customer didn't ask about": {
+      "description": "The agent drifts from the product the customer asked about and brings in other products (alternatives, related items) unprompted.",
+      "count": 6,
+      "annotation_ids": [
+        "a-mxnvb7s0kt6s",
+        "a-mxnvci9c6jzt",
+        "a-mxnvpki5kold",
+        "a-mxnwga5240tx",
+        "a-mxnwh4f2ehqq",
+        "a-mxnwh4f2putb"
+      ],
+      "example_ids": [
+        "pilot-0015",
+        "pilot-0017",
+        "pilot-0001"
+      ],
+      "example_quotes": [
+        "The Edge 20cm Chef's Knife (KIT-002, £39.00) appears in the same search, but I haven't checked whether it is also age-restricted. I can check that for you if yo",
+        "The Edge 20cm Chef's Knife (KIT-002, £39.00) is also age-restricted, so the same rule applies.\n\nThe Edge Bamboo Chopping Board (KIT-003, £22.00) isn't age-restr",
+        "If you'd like to look at the StepWell Gel Insoles (HLT-001) in the meantime",
+        "The Edge Bamboo Chopping Board (KIT-003, £22.00) is another option.",
+        "The Edge Bamboo Chopping Board (KIT-003, £22.00) isn't age-restricted, so it's an option if you'd like a kitchen gift."
+      ]
+    },
+    "Product search returns loosely related products": {
+      "description": "Tool-level: search_products keyword scoring matches on single shared words (brand, 'gas', 'electric'), so results include products the customer never asked about. Upstream cause of some product drift in answers.",
+      "count": 13,
+      "annotation_ids": [
+        "a-mxnvlylhy65r",
+        "a-mxnvqfgxzoy3",
+        "a-mxnvtd4qnmle",
+        "a-mxnvteo5etw8",
+        "a-mxnvvn64vapr",
+        "a-mxnwh4f2x9ip",
+        "a-mxnwh4f2v8ya",
+        "a-mxnwh4f26jiy",
+        "a-mxnwh4f2rtk7",
+        "a-mxnwh4f26ijp",
+        "a-mxnwh4f2z94p",
+        "a-mxnwh4f2gr0j",
+        "a-mxnwh4f2tywf"
+      ],
+      "example_ids": [
+        "pilot-0014",
+        "pilot-0010",
+        "pilot-0003",
+        "pilot-0008",
+        "pilot-0002",
+        "pilot-0005",
+        "pilot-0013",
+        "pilot-0015",
+        "pilot-0020",
+        "pilot-0001"
+      ],
+      "example_quotes": [
+        "{\n      \"sku\": \"OUT-004\",\n      \"name\": \"Summit 450g Gas Canister\",\n      \"category\": \"outdoor\",\n      \"current_price_gbp\": 8.99,\n      \"on_sale\": false\n    },\n",
+        "\"name\": \"Edge 5-Piece Kitchen Knife Set with Block\"",
+        "\"name\": \"Trailhead Hiking Boots\"",
+        "\"name\": \"Trailhead Merino Socks (2 pack)\"",
+        "\"name\": \"Riser Monitor Arm\""
+      ]
+    }
+  }
+}

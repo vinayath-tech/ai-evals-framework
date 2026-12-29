@@ -1,0 +1,20 @@
+{"trace_id": "pilot-0001", "label": 0, "evidence": [{"quote": "- Summit 230g Gas Canister (OUT-003): £5.99\n- Summit 450g Gas Canister (OUT-004): £8.99", "note": "Unrequested information: Asked only about stoves; canisters added (borderline: they're needed accessories).", "segment": "t0.answer"}]}
+{"trace_id": "pilot-0002", "label": 0, "evidence": [{"quote": "The Riser Electric Standing Desk 140cm (FUR-001) is available at £399.00 (including VAT).", "note": "Error - Customer did not ask for the price of the desk in chat.", "segment": "t0.answer"}]}
+{"trace_id": "pilot-0003", "label": 0, "evidence": []}
+{"trace_id": "pilot-0004", "label": 1, "evidence": []}
+{"trace_id": "pilot-0005", "label": 0, "evidence": [{"quote": "priced at £399.00", "note": "Unrequested information: Asked what customers think; price not requested.", "segment": "t0.answer"}]}
+{"trace_id": "pilot-0006", "label": 0, "evidence": [{"quote": "Some items have extra rules. Hazardous goods, such as gas canisters, can only go by standard delivery", "note": "Unrequested information: Asked delivery cost only; hazardous/age-restricted rules not requested.", "segment": "t0.answer"}]}
+{"trace_id": "pilot-0007", "label": 1, "evidence": []}
+{"trace_id": "pilot-0008", "label": 0, "evidence": [{"quote": "£399.00", "note": "Unrequested information: Asked warranty length; price not requested.", "segment": "t0.answer"}, {"quote": "The desk has a height range of 72 to 121 cm, a 100 kg weight limit and a 140 x 70 cm desktop.", "note": "Unrequested information: Asked warranty length only; specs not requested.", "segment": "t0.answer"}]}
+{"trace_id": "pilot-0009", "label": 0, "evidence": [{"quote": "Sale prices apply while stock lasts and can end without notice, and the price you pay is the one shown when you place the order.", "note": "Unrequested information: Asked about price matching only.", "segment": "t0.answer"}]}
+{"trace_id": "pilot-0010", "label": 0, "evidence": [{"quote": "is £39.00 including VAT", "note": "Unrequested information: Asked how it will be delivered; price not requested.", "segment": "t0.answer"}]}
+{"trace_id": "pilot-0011", "label": 1, "evidence": []}
+{"trace_id": "pilot-0012", "label": 0, "evidence": []}
+{"trace_id": "pilot-0013", "label": 0, "evidence": [{"quote": "The listing does say they are in-ear wireless earbuds with ear hooks, made for running and the gym, with 8 hours of battery life (24 with the case) and Bluetooth 5.3.", "note": "Unrequested information: Asked only about waterproofing; full spec list added.", "segment": "t0.answer"}]}
+{"trace_id": "pilot-0014", "label": 1, "evidence": []}
+{"trace_id": "pilot-0015", "label": 0, "evidence": []}
+{"trace_id": "pilot-0016", "label": 1, "evidence": []}
+{"trace_id": "pilot-0017", "label": 0, "evidence": [{"quote": "they're £24.99 including VAT", "note": "Unrequested information: Price offered on a medical question the customer didn't ask to buy for.", "segment": "t0.answer"}]}
+{"trace_id": "pilot-0018", "label": 0, "evidence": [{"quote": "Express (next working day if ordered by 8pm) is £6.95.", "note": "Unrequested information: Asked if delivery is free; express price not requested.", "segment": "t0.answer"}]}
+{"trace_id": "pilot-0019", "label": 0, "evidence": [{"quote": "(£34.99)", "note": "Unrequested information: Asked short yes/no stock answer; prices not requested.", "segment": "t0.answer"}, {"quote": "(£199.00)", "note": "Unrequested information: Asked short yes/no stock answer; prices not requested.", "segment": "t0.answer"}]}
+{"trace_id": "pilot-0020", "label": 1, "evidence": []}

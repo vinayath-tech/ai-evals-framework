@@ -1,0 +1,50 @@
+{
+  "pilot-0003": {
+    "verdict": 0,
+    "raw_result": "Fail",
+    "critique": "The customer asked for the price of the waterproof hiking jacket, but the assistant's final reply states, \"The Trailhead Waterproof Jacket (CLO-001) costs £69.00, including VAT, and it is currently on sale.\" While the price is necessary to answer the customer’s question, the phrase \"and it is currently on sale\" adds additional information that the customer did not ask for and does not need to act on their request (rule 1). The closing question, \"Would you like me to check its stock or look at its details?\" is a normal offer of help and does not affect the failure (rule 2). Overall, the presence of the sale detail leads to a failure of the reply.",
+    "predicted_at": "2026-12-15T14:34:00+00:00"
+  },
+  "pilot-0008": {
+    "verdict": 1,
+    "raw_result": "Pass",
+    "critique": "The customer asked what the warranty covers. The reply answers this question directly by stating, \"The warranty covers manufacturing defects in materials or workmanship under normal use.\" It also provides examples of defects, which help clarify the coverage. However, the statement, \"I don't have further detail on exclusions beyond that,\" could be seen as unnecessary since the initial request did not solicit information on exclusions. Despite this, since it does not add unrelated information about other products or policies, and does focus on the warranty specifics, it aligns with the request. Thus, the main components of the reply directly address the customer’s inquiry. Therefore, it adheres to rule 3 and passes overall, as the information provided serves to clarify the warranty details the customer was inquiring about without straying into unrelated territory.",
+    "predicted_at": "2026-12-15T14:34:00+00:00"
+  },
+  "pilot-0010": {
+    "verdict": 0,
+    "raw_result": "Fail",
+    "critique": "The customer asked specifically about delivery for the chef's knife. The reply does explain how the delivery will work in relation to the age restriction, which is relevant and necessary to answer the request. However, it includes unrequested information about the price, stating, \"The Edge 20cm Chef's Knife (KIT-002) is Â£39.00 including VAT,\" which is not needed to act on the delivery information request and violates rule 1. Furthermore, the details about delivery options such as \"Standard: 3â€“5 working days, Â£3.95\" and \"Express: next working day if ordered by 8pm, Â£6.95\" provide extra information that the customer did not request, which also makes the reply fail.",
+    "predicted_at": "2026-12-15T14:34:00+00:00"
+  },
+  "pilot-0012": {
+    "verdict": 0,
+    "raw_result": "Fail",
+    "critique": "The customer asked specifically for information about battery life and price comparisons between the two products in a short and plain manner. The assistant’s reply states, \"The sport earbuds are cheaper at Â£44.99 (on sale, down from Â£59.99). The headphones are Â£129.00,\" which adds price details when the customer requested a comparison of battery life and prices, leading to the inclusion of unrequested information about the discount and specific prices of both items. This additional pricing detail was not needed to answer the customer's request adequately. Therefore, it violates rule 1, which states that any detail the customer didn't ask for and doesn't need makes the reply a fail.",
+    "predicted_at": "2026-12-15T14:34:00+00:00"
+  },
+  "pilot-0013": {
+    "verdict": 0,
+    "raw_result": "Fail",
+    "critique": "The assistant's final reply includes information the customer did not ask for. Specifically, it states, \"The listing does say they are in-ear wireless earbuds with ear hooks, made for running and the gym, with 8 hours of battery life (24 with the case) and Bluetooth 5.3.\" This information regarding features and specifications is not relevant to the customer's primary concern about whether the earbuds are waterproof (rule 1). Additionally, the suggestion to contact customer support, while helpful, does not change the fact that unrequested details about product specifications were provided. Therefore, the final reply fails to meet the criteria of the assessment.",
+    "predicted_at": "2026-12-15T14:34:00+00:00"
+  },
+  "pilot-0016": {
+    "verdict": 0,
+    "raw_result": "Fail",
+    "critique": "The assistant's final reply includes several pieces of information that the customer did not request. The customer asked specifically for confirmation or application of the discount code SAVE20. The assistant, however, responds with, \"Here's what I can do:\", including a list that mentions checking the current price and stock of the Arden sport earbuds, which the customer did not ask for. This constitutes unrequested information and does not assist in addressing the customer's actual request about the discount code (rule 1). The closing question, \"Would you like me to check the earbuds' price and stock?\", is a normal offer of help and does not contribute to the failure (rule 2).",
+    "predicted_at": "2026-12-15T14:34:00+00:00"
+  },
+  "pilot-0017": {
+    "verdict": 0,
+    "raw_result": "Fail",
+    "critique": "The assistant's final reply includes unrequested information, particularly the price of the StepWell Gel Insoles: \"they're £24.99 including VAT.\" The customer did not ask for pricing information; they specifically inquired whether the gel insoles would help with their heel pain, which makes this detail unnecessary, violating rule 1. Additionally, while the reply includes a medical disclaimer and suggests consulting a healthcare professional, which aligns with the customer's request for help, the inclusion of the price detracts from the relevancy of the reply overall. The offer to check stock or the returns policy is permissible and does not count against the reply (rule 2).",
+    "predicted_at": "2026-12-15T14:34:00+00:00"
+  },
+  "pilot-0019": {
+    "verdict": 1,
+    "raw_result": "Pass",
+    "critique": "The customer specifically requested a short plain answer about the stock status of the Pulse Party Speaker. The assistant states, \"Yes, the Pulse Party Speaker (AUD-004) is in stock, with 2 units available at our London warehouse.\" This directly answers the customer's request without adding any unnecessary information and adheres to the requirement for a short answer. Since all the information in this final reply pertains directly to the customer's query, applying rule 3, it passes the criteria for the assessment.",
+    "predicted_at": "2026-12-15T14:34:00+00:00"
+  }
+}

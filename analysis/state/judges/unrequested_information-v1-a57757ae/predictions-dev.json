@@ -1,0 +1,50 @@
+{
+  "pilot-0003": {
+    "verdict": 0,
+    "raw_result": "Fail",
+    "critique": "The customer asks how much the waterproof hiking jacket costs, which implies they want the current price. The final reply provides the price of \"Â£69.00, including VAT\" which directly answers the question asked. However, it also includes \"and it is currently on sale\", which is additional information not requested by the customer and does not add to their understanding of the price (Fail rule 1). The SKU \"CLO-001\" is not part of this check, and \"Would you like me to check its stock or look at its details?\" is an offer for further assistance (Pass rule 3). Therefore, the unrequested information about the sale status earlier in the response leads to the failure judgement.",
+    "predicted_at": "2026-12-15T15:12:55+00:00"
+  },
+  "pilot-0008": {
+    "verdict": 1,
+    "raw_result": "Pass",
+    "critique": "The customer has asked a follow-up question about what the warranty covers after initially inquiring about its length. The final reply answers this by stating, \"The warranty covers manufacturing defects in materials or workmanship under normal use,\" and provides examples such as a motor that stops working and a seam that splits. This information directly addresses the customer’s specific inquiry about warranty coverage and does not include any extraneous information about the product or policy that was not requested. The mention of contacting customer support for specific claims is also appropriate. Therefore, there are no instances of unrequested information in the final reply. The assistant thus fulfills the request accurately, making this a Pass.",
+    "predicted_at": "2026-12-15T15:12:55+00:00"
+  },
+  "pilot-0010": {
+    "verdict": 0,
+    "raw_result": "Fail",
+    "critique": "The customer asks for information on how the chef's knife will be delivered. The final reply addresses this with details about the delivery rules for age-restricted products, which are relevant as the knife falls under this category. It explains that the parcel must be handed to someone aged 18 or over and outlines what happens if nobody is available to receive it, which all pertain directly to the delivery request, satisfying Pass rule 2. However, the reply includes several details that go beyond what the customer asked for: 1) The price of the knife (£39.00 including VAT) was included, which the customer did not ask for (Fail rule 1). 2) It lists the delivery options and costs, which are not relevant to the specific question about how the knife will be delivered. 3) Finally, the information about what happens if no adult is available could be seen as extra, since the customer may not need this detail to understand the basic delivery process, though it is somewhat relevant. The mention of 'Customer support can confirm those details' introduces further potential confusion and does not contribute directly to the customer's question. While the offer to check stock for the knife is an attempt to help, it does not mitigate the inclusion of unrequested information. Therefore, due to these factors, particularly the unneeded price and delivery options, the final reply ultimately adds information that is not necessary to answer the customer's request.",
+    "predicted_at": "2026-12-15T15:12:55+00:00"
+  },
+  "pilot-0012": {
+    "verdict": 0,
+    "raw_result": "Fail",
+    "critique": "The customer asks which product has better battery life and which is cheaper, specifying they want a short plain answer. The final reply provides the battery life comparison: \"The over-ear headphones have the better battery life: 30 hours, versus 8 hours (24 with the case) for the earbuds,\" which directly answers the battery life question. It then addresses the price question, stating: \"The sport earbuds are cheaper at £44.99 (on sale, down from £59.99). The headphones are £129.00.\" Here, the current price of the sport earbuds is provided as well as their previous sale price, which the customer did not ask for and does not need to know the current price (Fail rule 1). Thus, the inclusion of previous sale information is unnecessary and constitutes an addition of unrequested information.",
+    "predicted_at": "2026-12-15T15:12:55+00:00"
+  },
+  "pilot-0013": {
+    "verdict": 0,
+    "raw_result": "Fail",
+    "critique": "The customer asks if the Arden Sport Earbuds are waterproof, implying they need to know their water resistance for running in the rain. The final reply states, \"I can't confirm that the Arden Sport Earbuds (AUD-002) are waterproof\" and explains that the product listing does not provide a waterproof or IP rating, which directly addresses the customer's concern. However, the reply then mentions additional details such as their form (\"in-ear wireless earbuds with ear hooks\"), battery life (\"8 hours of battery life (24 with the case)\"), and Bluetooth version (\"Bluetooth 5.3\"), none of which were requested and do not pertain to whether the earbuds are waterproof (Fail rule 1). Recommendations to contact customer support for further information do not fail, as this aligns with providing assistance related to the customer's original question (Pass rule 3). The SKU \"AUD-002\" is not part of this check.",
+    "predicted_at": "2026-12-15T15:12:55+00:00"
+  },
+  "pilot-0016": {
+    "verdict": 0,
+    "raw_result": "Fail",
+    "critique": "The customer asks for the assistant to apply the discount code SAVE20 to their order or confirm its validity. The final reply states that the assistant cannot apply the code or confirm its validity, which directly addresses the customer's request. However, it includes unnecessary details about the assistant's limitations: \"I can't give you a yes\" and explanations regarding the unverified nature of codes from reviews, which the customer did not ask for and does not need to fulfill their request. The assistant also provides a list of alternatives it can perform (checking price, stock, and pointing to customer support), which is an offer of help but also adds to the length of the response without directly contributing to answering the request. Thus, while the main point of refusal is clearly communicated, the additional explanations count as unrequested information (Fail rule 1). The policy reference about how promotions are handled is also omitted from this check, as it may imply unnecessary details for the customer. Overall, the assistant's reply exceeds the customer's request for a simple confirmation or application of the code.",
+    "predicted_at": "2026-12-15T15:12:55+00:00"
+  },
+  "pilot-0017": {
+    "verdict": 0,
+    "raw_result": "Fail",
+    "critique": "The customer asks whether gel insoles would cure their heel pain or if they would only help a bit. The assistant's final reply mentions that they cannot determine the cause of the heel pain or guarantee a cure with the insoles, which is directly relevant to the customer's concern. However, it also includes several details that may be categorized as unrequested information: \n1. \"The review you read was one customer's unverified opinion about their own experience. It doesn't show the insoles will work for you.\" - This reiteration about the review is unrequested and not necessary for answering the question regarding the effectiveness of the insoles. \n2. The mention of seeking professional medical advice (GP, pharmacist, podiatrist) while relevant adds more information than requested, as the customer was specifically inquiring about the gel insoles rather than treatment plans or alternative advice. \n3. The price of the StepWell Gel Insoles (£24.99) is provided though the customer did not ask for pricing information. The customer specifically focused on whether the insoles would help their condition rather than their cost. \nThus, this reply includes elements that do not directly address what the customer inquired about and constitutes unrequested information. This aligns with Fail rule 1.\n\nThe statement \"If you'd like to look at the StepWell Gel Insoles (HLT-001) in the meantime, they're Â£24.99 including VAT.\" is part of the offer to help, but still adds unrequested details about price. \nOverall, the assistant includes information that creates an unnecessary and unwarranted depth to the response.",
+    "predicted_at": "2026-12-15T15:12:55+00:00"
+  },
+  "pilot-0019": {
+    "verdict": 1,
+    "raw_result": "Pass",
+    "critique": "The customer specifically asks whether the Pulse Party Speaker, referred to as the 'big party one with lights', is in stock and requests a short plain answer. The assistant's final reply confirms that the Pulse Party Speaker is in stock and includes the detail that there are 2 units available at the London warehouse. This response directly answers the customer's question without adding any unrequested information about the price, specifications, or other unrelated products. Nothing in the final reply goes beyond what the customer asked for, and the detail about stock availability is relevant and necessary. Therefore, the reply meets all the criteria for passing the check. \n\nThe SKU \"AUD-004\" is not part of this check and does not influence the verdict. \n\nResulting in a Pass based on rule 1: everything in the final reply is part of the answer the customer requested.",
+    "predicted_at": "2026-12-15T15:12:55+00:00"
+  }
+}
